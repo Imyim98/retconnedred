@@ -4,4 +4,4 @@ MtSilver_Entrance_Frlg_MapScripts::
 
 MtSilver_Entrance_Frlg_OnTransition::
 	setworldmapflag FLAG_WORLD_MAP_MT_SILVER_ENTRANCE
-	end
+	return

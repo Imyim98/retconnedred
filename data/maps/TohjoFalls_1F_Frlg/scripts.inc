@@ -4,4 +4,4 @@ TohjoFalls_1F_Frlg_MapScripts::
 
 TohjoFalls_1F_Frlg_OnTransition::
 	setworldmapflag FLAG_WORLD_MAP_TOHJO_FALLS_1F
-	end
+	return

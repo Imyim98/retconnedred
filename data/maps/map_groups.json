@@ -36,6 +36,7 @@
     "gMapGroup_IndoorRoute124",
     "gMapGroup_Link_Frlg",
     "gMapGroup_Dungeons_Frlg",
+    "gMapGroup_JohtoDungeons",
     "gMapGroup_SpecialArea_Frlg",
     "gMapGroup_TownsAndRoutes_Frlg",
     "gMapGroup_IndoorPallet_Frlg",
@@ -795,7 +796,9 @@
     "SixIsland_DottedHole_B4F_Frlg",
     "SixIsland_DottedHole_SapphireRoom_Frlg",
     "SixIsland_PatternBush_Frlg",
-    "SixIsland_AlteringCave_Frlg",
+    "SixIsland_AlteringCave_Frlg"
+  ],
+  "gMapGroup_JohtoDungeons": [
     "MtSilver_Entrance_Frlg",
     "MtSilver_1F_Frlg",
     "MtSilver_1F_Rooms_Frlg",
