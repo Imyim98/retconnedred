@@ -1650,6 +1650,10 @@
     {
       "id": "MAPSEC_TOHJO_FALLS",
       "name": "TOHJO FALLS"
+    },
+    {
+      "id": "MAPSEC_TOHJO_BAY",
+      "name": "TOHJO BAY"
     }
   ]
 }

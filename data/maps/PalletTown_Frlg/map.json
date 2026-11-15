@@ -23,6 +23,11 @@
       "map": "MAP_ROUTE21_NORTH",
       "offset": 0,
       "direction": "down"
+    },
+    {
+      "map": "MAP_TOHJO_BAY_FRLG",
+      "offset": -26,
+      "direction": "left"
     }
   ],
   "object_events": [

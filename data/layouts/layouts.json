@@ -10413,6 +10413,19 @@
       "border_filepath": "data/layouts/TohjoFalls_2F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/TohjoFalls_2F_Frlg/map.bin",
       "layout_version": "frlg"
+    },
+    {
+      "id": "LAYOUT_TOHJO_BAY_FRLG",
+      "name": "TohjoBay_Frlg_Layout",
+      "width": 60,
+      "height": 96,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_General_Frlg",
+      "secondary_tileset": "gTileset_PalletTown",
+      "border_filepath": "data/layouts/TohjoBay_Frlg/border.bin",
+      "blockdata_filepath": "data/layouts/TohjoBay_Frlg/map.bin",
+      "layout_version": "frlg"
     }
   ]
 }
