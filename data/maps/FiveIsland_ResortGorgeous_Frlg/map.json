@@ -21,12 +21,12 @@
     },
     {
       "map": "MAP_SIX_ISLAND_WATER_PATH",
-      "offset": 30,
+      "offset": 27,
       "direction": "up"
     },
     {
       "map": "MAP_SIX_ISLAND_RUIN_VALLEY",
-      "offset": -18,
+      "offset": -21,
       "direction": "up"
     }
   ],
